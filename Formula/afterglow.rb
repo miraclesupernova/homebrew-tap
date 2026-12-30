@@ -5,23 +5,23 @@ class Afterglow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.1/afterglow_0.3.1_darwin_arm64.tar.gz"
-      sha256 "7c65fc10e450a946a290b441cae2ad4b6ffabf160266bb33cb4f7e9d5e9cc938"
+      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v1.0.0/afterglow_1.0.0_darwin_arm64.tar.gz"
+      sha256 "93306b0da32f214855e977a769e871718ca3d000d7f2265429b8efacb66a8087"
     end
     on_intel do
-      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.1/afterglow_0.3.1_darwin_amd64.tar.gz"
-      sha256 "3d5a1749e027bbb226f58e7ba2d98ae346f53b929cd27793d8559a1fc8abd440"
+      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v1.0.0/afterglow_1.0.0_darwin_amd64.tar.gz"
+      sha256 "3546fac257a0e8883e4aacd7c221de95774f076fec4226fb1fddb476fe72536b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.1/afterglow_0.3.1_linux_arm64.tar.gz"
-      sha256 "0f86460aaecd5ba97f35d53aa9bd8afb4e744428c2942850937b842a64bd62e6"
+      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v1.0.0/afterglow_1.0.0_linux_arm64.tar.gz"
+      sha256 "aa66e55449cd6e43a05c8230f8f04850bbe0da0aa9490196254fab4fe72f20f7"
     end
     on_intel do
-      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v0.3.1/afterglow_0.3.1_linux_amd64.tar.gz"
-      sha256 "b5d314b46aaa47767ebe1b9439bf86cbefed3dd40aae2aa01afbc20edd7f72e0"
+      url "https://github.com/miraclesupernova/afterglow-cli/releases/download/v1.0.0/afterglow_1.0.0_linux_amd64.tar.gz"
+      sha256 "2490fd5315d00c4527784ec75fe1df81a32e51ceb317d6e7634b6e3826da72bd"
     end
   end
 
