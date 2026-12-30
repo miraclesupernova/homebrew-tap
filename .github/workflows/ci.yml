@@ -1,0 +1,32 @@
+name: CI
+
+# Checks the formula's style, installs it and runs its test, on macOS and Linux.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      # Linux runners have Homebrew, but not on the PATH.
+      - if: runner.os == 'Linux'
+        run: echo /home/linuxbrew/.linuxbrew/bin >>"$GITHUB_PATH"
+      - run: brew tap miraclesupernova/tap "$GITHUB_WORKSPACE"
+      - run: brew style miraclesupernova/tap
+      - run: brew install miraclesupernova/tap/afterglow
+      - run: brew test miraclesupernova/tap/afterglow
